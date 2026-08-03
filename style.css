@@ -1,0 +1,4 @@
+body{background:#0a0a23;color:white;text-align:center;font-family:sans-serif;margin:0;padding:20px;}
+.container{margin-top:50px;}
+#spinBtn{padding:15px 40px;font-size:20px;background:#00ff88;border:none;border-radius:10px;color:black;font-weight:bold;margin-top:20px;}
+#result{margin-top:20px;font-size:18px;color:#00ff88;}
